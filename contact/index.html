@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Livens Engineer</title>
+  <meta name="description" content="Contact Livens Byiringiro by email, LinkedIn or GitHub. Open to internships, engineering collaborations and technical conversations." />
+  <meta name="theme-color" content="#0a1428" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Livens Engineer" />
+  <meta property="og:description" content="Start a conversation about design, engineering collaboration or an opportunity." />
+  <meta property="og:url" content="https://livens-engineer.github.io/contact/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page="contact" data-base="..">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-topbar"></div>
+
+  <div class="layout">
+    <aside id="site-sidebar" class="sidebar" aria-label="Primary navigation"></aside>
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <main id="main" class="main">
+      <div class="page">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><span aria-current="page">Contact</span></nav>
+
+        <header class="page-hero">
+          <div class="page-hero__copy">
+            <span class="eyebrow">Let's connect</span>
+            <h1>Start a conversation.</h1>
+            <p class="lede">Whether you want to discuss a project, ask about a design decision, explore a collaboration or share an opportunity, I would be glad to hear from you.</p>
+          </div>
+          <div class="page-hero__mark" aria-hidden="true"><span>CT</span><small>Say hello</small></div>
+        </header>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-list">
+              <a class="contact-card" data-email-link href="mailto:livensbyiringiro7@gmail.com">
+                <span class="contact-card__icon" aria-hidden="true">@</span>
+                <span class="contact-card__body"><span>Email</span><strong data-email-text>livensbyiringiro7@gmail.com</strong></span>
+                <span aria-hidden="true">→</span>
+              </a>
+
+              <a class="contact-card" data-linkedin-link href="https://www.linkedin.com/in/byiringiro-livens-6a2934380" target="_blank" rel="noopener">
+                <span class="contact-card__icon" aria-hidden="true">in</span>
+                <span class="contact-card__body"><span>LinkedIn</span><strong>Byiringiro Livens</strong></span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a class="contact-card" data-github-link href="https://github.com/Livens-Engineer" target="_blank" rel="noopener">
+                <span class="contact-card__icon" aria-hidden="true">GH</span>
+                <span class="contact-card__body"><span>GitHub</span><strong>Livens-Engineer</strong></span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <div class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">RW</span>
+                <span class="contact-card__body"><span>Location</span><strong>Kigali, Rwanda</strong></span>
+              </div>
+            </div>
+
+            <button class="copy-button" type="button" data-copy-email>Copy email address</button>
+
+            <div class="home-panel" style="margin-top: 20px;">
+              <h3>Open to</h3>
+              <ul class="bullet-list check-list">
+                <li>Engineering internships and graduate opportunities.</li>
+                <li>Mechanical design, CAD and documentation collaborations.</li>
+                <li>Student engineering projects and club work.</li>
+                <li>Technical conversations about design, simulation and manufacturing.</li>
+              </ul>
+              <p class="read-only-note">I usually reply within a few working days. Please include a clear subject and the context of your message.</p>
+            </div>
+          </div>
+
+          <div class="form-panel">
+            <h2>Send a message</h2>
+            <p>This form opens your own email app with the message ready to send. Nothing is stored on this website.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="contact-name">Your name *</label>
+                  <input id="contact-name" name="name" type="text" autocomplete="name" required placeholder="Your full name" />
+                </div>
+                <div class="field">
+                  <label for="contact-email">Your email *</label>
+                  <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+                </div>
+                <div class="field field--full">
+                  <label for="contact-subject">Subject *</label>
+                  <input id="contact-subject" name="subject" type="text" required placeholder="What is your message about?" />
+                </div>
+                <div class="field field--full">
+                  <label for="contact-message">Message *</label>
+                  <textarea id="contact-message" name="message" required placeholder="Tell me about the project, question or opportunity…"></textarea>
+                </div>
+                <div class="field field--full" style="position: absolute; left: -9999px;" aria-hidden="true">
+                  <label for="contact-website">Leave this field empty</label>
+                  <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+              </div>
+
+              <div class="button-row" style="margin-top: 16px;">
+                <button class="button" type="submit">Open email and send</button>
+                <a class="button button--ghost" data-email-link href="mailto:livensbyiringiro7@gmail.com">Email directly</a>
+              </div>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <p class="form-note">This is a static website hosted on GitHub Pages, so there is no server-side form processing. The form uses your email application to send the message.</p>
+            </form>
+          </div>
+        </div>
+
+        <section class="section">
+          <div class="cta-panel" data-reveal>
+            <div>
+              <span class="eyebrow">Before you go</span>
+              <h2>See how I approach engineering problems.</h2>
+              <p>The project documentation shows the design, simulation, manufacturing and reflection behind the work.</p>
+            </div>
+            <div class="button-row">
+              <a class="button" href="../projects/index.html">Explore projects</a>
+              <a class="button button--ghost" href="../about/index.html">About Livens</a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

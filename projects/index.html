@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Engineering Projects — Livens Engineer</title>
+  <meta name="description" content="Browse finished and ongoing mechanical engineering projects by Livens Byiringiro: aircraft concept design, CNC plasma cutter design, mechanical CAD and sheet metal work." />
+  <meta name="theme-color" content="#0a1428" />
+  <link rel="canonical" href="https://livens-engineer.github.io/projects/" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Engineering Projects — Livens Engineer" />
+  <meta property="og:description" content="Finished and ongoing engineering projects, documented from inspiration through design, simulation, manufacturing and testing." />
+  <meta property="og:url" content="https://livens-engineer.github.io/projects/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page="projects" data-base="..">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-topbar"></div>
+
+  <div class="layout">
+    <aside id="site-sidebar" class="sidebar" aria-label="Primary navigation"></aside>
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <main id="main" class="main">
+      <div class="page">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><span aria-current="page">Projects</span></nav>
+
+        <header class="page-hero">
+          <div class="page-hero__copy">
+            <span class="eyebrow">Engineering portfolio</span>
+            <h1>Projects, documented from idea to outcome.</h1>
+            <p class="lede">Browse finished and ongoing work across mechanical design, simulation, CNC manufacturing, CAD modelling and product development. Open any project to see its full documentation, task progress and resources.</p>
+          </div>
+          <div class="page-hero__mark" aria-hidden="true"><span>03</span><small>Featured builds</small></div>
+        </header>
+
+        <div class="notice">
+          <span aria-hidden="true">i</span>
+          <p>Projects marked <strong>SAMPLE</strong> are clearly labelled placeholders, not invented engineering work. The aircraft, CNC plasma cutter and mechanical CAD entries are based on my own university and club work. Media is being documented and will replace the technical placeholders.</p>
+        </div>
+
+        <!-- Filters -->
+        <section class="filter-bar" aria-label="Project filters">
+          <div class="filter-bar__row">
+            <div class="field">
+              <label for="project-search">Search projects</label>
+              <input id="project-search" type="search" placeholder="Try “CAD”, “simulation”, “CNC” or “sheet metal”…" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="project-category">Category</label>
+              <select id="project-category">
+                <option value="all">All categories</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-bar__bottom">
+            <div class="status-tabs" role="group" aria-label="Filter by project status">
+              <button class="status-tab" type="button" data-status-filter="all" aria-pressed="true">All projects</button>
+              <button class="status-tab" type="button" data-status-filter="finished" aria-pressed="false">Finished</button>
+              <button class="status-tab" type="button" data-status-filter="ongoing" aria-pressed="false">Ongoing</button>
+            </div>
+            <div class="filter-bar__meta">
+              <span id="project-count" aria-live="polite">3 projects</span>
+              <button class="filter-clear" type="button" id="clear-project-filters" hidden>Clear filters</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="project-grid" id="projects-grid"></div>
+
+        <div class="empty-state" id="projects-empty" hidden>
+          <span class="empty-state__icon" aria-hidden="true">+</span>
+          <h2>No projects match those filters</h2>
+          <p>Try a different search term, category or status. All documented projects are still available when you clear the filters.</p>
+        </div>
+
+        <noscript>
+          <div class="notice notice--red">
+            <p><strong>JavaScript is disabled.</strong> The project gallery is generated from a data file. Please enable JavaScript to browse the projects, or open the project data in <code>assets/js/data.js</code>.</p>
+          </div>
+        </noscript>
+
+        <!-- How documentation works -->
+        <section class="section" aria-labelledby="method-title">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow">Documentation method</span>
+              <h2 id="method-title">How each project is recorded</h2>
+              <p>Every project page follows the same structure, so you can compare work honestly and see where the evidence is strong, still developing or not yet available.</p>
+            </div>
+          </div>
+
+          <div class="home-grid">
+            <div class="home-panel" data-reveal>
+              <h3>01 — Design &amp; simulate</h3>
+              <p class="section-copy">The problem, objectives, inspiration, research, alternatives and engineering decisions. Then the CAD model, materials, calculations, drawings and simulation results.</p>
+            </div>
+            <div class="home-panel" data-reveal>
+              <h3>02 — Make &amp; test</h3>
+              <p class="section-copy">The manufacturing process stage by stage, with workshop photographs, machine videos and assembly notes. Results, limitations and improvements are recorded honestly.</p>
+            </div>
+          </div>
+
+          <div class="home-panel" style="margin-top: 16px;" data-reveal>
+            <h3>03 — Learn &amp; publish</h3>
+            <p class="section-copy">A task tracker shows completed, ongoing and pending work. Challenges, mistakes and lessons learned are part of the record. Downloads only appear when a real file has been added.</p>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="project-cta-title">
+          <div class="cta-panel" data-reveal>
+            <div>
+              <span class="eyebrow">Collaboration</span>
+              <h2 id="project-cta-title">Interested in a project, or working together?</h2>
+              <p>I am happy to explain a design decision, share what I am learning or discuss an engineering opportunity.</p>
+            </div>
+            <div class="button-row">
+              <a class="button" href="../contact/index.html">Contact me</a>
+              <a class="button button--ghost" href="../academic/index.html">Academic journey</a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

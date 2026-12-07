@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder cover for the Aircraft Concept Design project</title>
+  <desc id="desc">A technical blueprint-style placeholder drawing of an aircraft. It is not a photograph of real work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1326"/>
+      <stop offset="0.55" stop-color="#0c1a33"/>
+      <stop offset="1" stop-color="#081120"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f6bff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2f6bff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2f6bff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#8fb4ff" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridFine" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" fill="none" stroke="#8fb4ff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#gridFine)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <circle cx="1180" cy="430" r="330" fill="url(#glow)"/>
+
+  <!-- frame -->
+  <rect x="40" y="40" width="1520" height="920" fill="none" stroke="#2f6bff" stroke-opacity="0.28"/>
+  <path d="M40 96h34M74 40v56" stroke="#2f6bff" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M1560 904h-34M1526 960v-56" stroke="#2f6bff" stroke-width="2" stroke-opacity="0.6"/>
+
+  <!-- header -->
+  <text x="80" y="96" fill="#6d89b5" font-family="'Courier New', monospace" font-size="20" letter-spacing="4">PROJECT 01 / SIMULATION &amp; ANALYSIS</text>
+  <text x="1520" y="96" text-anchor="end" fill="#6d89b5" font-family="'Courier New', monospace" font-size="20" letter-spacing="4">2025</text>
+  <line x1="80" y1="120" x2="1520" y2="120" stroke="#2f6bff" stroke-opacity="0.22"/>
+
+  <!-- aircraft top view -->
+  <g fill="none" stroke="#dce8ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M800 210 L824 400 L840 470 L1130 600 L1130 648 L843 552 L832 746 L920 806 L920 838 L800 806 L680 838 L680 806 L768 746 L757 552 L470 648 L470 600 L760 470 L776 400 Z" fill="#2f6bff" fill-opacity="0.07"/>
+    <path d="M800 250 L800 760" stroke="#2f6bff" stroke-opacity="0.8" stroke-dasharray="10 8"/>
+    <path d="M800 210 L800 806" stroke="#2f6bff" stroke-opacity="0.35" stroke-dasharray="3 7"/>
+  </g>
+
+  <!-- flow lines -->
+  <g fill="none" stroke="#4d84ff" stroke-opacity="0.55" stroke-width="2">
+    <path d="M280 360 C420 360 520 400 640 440"/>
+    <path d="M280 430 C420 430 520 456 630 486"/>
+    <path d="M280 500 C420 500 520 516 620 532"/>
+    <path d="M280 570 C420 570 520 578 610 582"/>
+    <path d="M1320 360 C1180 360 1080 400 960 440"/>
+    <path d="M1320 430 C1180 430 1080 456 970 486"/>
+    <path d="M1320 500 C1180 500 1080 516 980 532"/>
+    <path d="M1320 570 C1180 570 1080 578 990 582"/>
+  </g>
+  <g fill="#4d84ff" fill-opacity="0.7">
+    <path d="M280 352l18 8-18 8z"/><path d="M280 422l18 8-18 8z"/><path d="M280 492l18 8-18 8z"/><path d="M280 562l18 8-18 8z"/>
+    <path d="M1320 352l-18 8 18 8z"/><path d="M1320 422l-18 8 18 8z"/><path d="M1320 492l-18 8 18 8z"/><path d="M1320 562l-18 8 18 8z"/>
+  </g>
+
+  <!-- callouts -->
+  <g stroke="#2f6bff" stroke-opacity="0.6" fill="none">
+    <circle cx="800" cy="210" r="8"/>
+    <path d="M800 202 L800 168 L1010 168"/>
+    <path d="M1010 168 L1050 168"/>
+    <circle cx="1130" cy="624" r="8"/>
+    <path d="M1138 624 L1210 624 L1210 690"/>
+  </g>
+  <text x="1060" y="174" fill="#8fb4ff" font-family="'Courier New', monospace" font-size="18">FUSELAGE DATUM</text>
+  <text x="1218" y="698" fill="#8fb4ff" font-family="'Courier New', monospace" font-size="18">WING SECTION</text>
+
+  <!-- dimensions -->
+  <g stroke="#e5484d" stroke-opacity="0.75" fill="none" stroke-width="1.5">
+    <path d="M470 700 L470 735 M1130 700 L1130 735 M470 722 L1130 722"/>
+    <path d="M470 722l14-6v12zM1130 722l-14-6v12z"/>
+  </g>
+  <text x="800" y="716" text-anchor="middle" fill="#e5484d" font-family="'Courier New', monospace" font-size="18">SPAN — TO BE DOCUMENTED</text>
+
+  <!-- placeholder label -->
+  <rect x="80" y="828" width="560" height="66" fill="#081120" stroke="#e5484d" stroke-opacity="0.7"/>
+  <text x="104" y="870" fill="#ff8a8d" font-family="'Courier New', monospace" font-size="20" letter-spacing="2">PLACEHOLDER COVER — REPLACE WITH YOUR PROJECT PHOTO</text>
+  <text x="1520" y="870" text-anchor="end" fill="#6d89b5" font-family="'Courier New', monospace" font-size="18" letter-spacing="3">LIVENS ENGINEER / CAD STUDY</text>
+</svg>

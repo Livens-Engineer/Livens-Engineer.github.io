@@ -1,0 +1,22 @@
+# Files and folders that should not be published
+
+These are your private working files, not part of the website.
+
+/cv/
+/image/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.log
+
+/template-example/

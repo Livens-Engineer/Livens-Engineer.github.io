@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder cover for the CNC Plasma Cutter project</title>
+  <desc id="desc">A technical blueprint-style placeholder drawing of a CNC gantry. It is not a photograph of real work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1326"/>
+      <stop offset="0.6" stop-color="#0d1b34"/>
+      <stop offset="1" stop-color="#081120"/>
+    </linearGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#8fb4ff" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <pattern id="gridFine" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" fill="none" stroke="#8fb4ff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="spark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb45c" stop-opacity="0.85"/>
+      <stop offset="0.4" stop-color="#e5484d" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e5484d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#gridFine)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <rect x="40" y="40" width="1520" height="920" fill="none" stroke="#2f6bff" stroke-opacity="0.28"/>
+  <text x="80" y="96" fill="#6d89b5" font-family="'Courier New', monospace" font-size="20" letter-spacing="4">PROJECT 02 / CNC MANUFACTURING</text>
+  <text x="1520" y="96" text-anchor="end" fill="#6d89b5" font-family="'Courier New', monospace" font-size="20" letter-spacing="4">ONGOING</text>
+  <line x1="80" y1="120" x2="1520" y2="120" stroke="#2f6bff" stroke-opacity="0.22"/>
+
+  <!-- machine: table -->
+  <g fill="none" stroke="#dce8ff" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="330" y="640" width="940" height="34" fill="#2f6bff" fill-opacity="0.08"/>
+    <rect x="330" y="674" width="940" height="22"/>
+    <path d="M370 696v64M1230 696v64M370 760h860" stroke-width="4"/>
+    <!-- slats -->
+    <path d="M390 640v34M430 640v34M470 640v34M510 640v34M550 640v34M590 640v34M630 640v34M670 640v34M710 640v34M750 640v34M790 640v34M830 640v34M870 640v34M910 640v34M950 640v34M990 640v34M1030 640v34M1070 640v34M1110 640v34M1150 640v34M1190 640v34" stroke-width="1.5" stroke="#6d89b5"/>
+    <!-- gantry -->
+    <path d="M300 630V300h80v330" stroke-width="4"/>
+    <path d="M1220 630V300h80v330" stroke-width="4"/>
+    <rect x="300" y="300" width="1000" height="54" fill="#2f6bff" fill-opacity="0.1" stroke-width="4"/>
+    <rect x="290" y="286" width="1020" height="16" fill="#2f6bff" fill-opacity="0.22"/>
+    <!-- carriage -->
+    <rect x="710" y="286" width="150" height="110" rx="4" fill="#081120" stroke-width="3"/>
+    <path d="M760 396v120" stroke-width="3"/>
+    <path d="M715 516h90l-45 66z" fill="#e5484d" fill-opacity="0.22" stroke="#e5484d" stroke-width="3"/>
+    <!-- torch -->
+    <path d="M785 582v58" stroke="#e5484d" stroke-width="3"/>
+    <circle cx="785" cy="645" r="6" fill="#ffb45c"/>
+    <circle cx="785" cy="645" r="80" fill="url(#spark)"/>
+    <!-- sparks -->
+    <g stroke="#ffb45c" stroke-width="2" stroke-opacity="0.85">
+      <path d="M785 646l-58 42M785 646l48 50M785 646l-78 12M785 646l66 22M785 646l-30 68"/>
+    </g>
+  </g>
+  <!-- cables -->
+  <path d="M330 322 C470 250 620 260 710 300" fill="none" stroke="#6d89b5" stroke-width="3" stroke-dasharray="8 7"/>
+  <path d="M860 300 C980 240 1120 250 1220 318" fill="none" stroke="#6d89b5" stroke-width="3" stroke-dasharray="8 7"/>
+
+  <!-- dimensions -->
+  <g stroke="#e5484d" stroke-opacity="0.75" fill="none" stroke-width="1.5">
+    <path d="M330 800h940M330 792v16M1270 792v16"/>
+    <path d="M330 800l14-6v12zM1270 800l-14-6v12z"/>
+    <path d="M1360 300v330M1352 300h16M1352 630h16"/>
+    <path d="M1360 300l-6 14h12zM1360 630l-6-14h12z"/>
+  </g>
+  <text x="800" y="790" text-anchor="middle" fill="#e5484d" font-family="'Courier New', monospace" font-size="18">CUTTING WIDTH — TO BE CONFIRMED</text>
+  <text x="1380" y="475" fill="#e5484d" font-family="'Courier New', monospace" font-size="18" transform="rotate(90 1380 475)">TRAVEL — TO BE CONFIRMED</text>
+
+  <!-- callouts -->
+  <g stroke="#2f6bff" fill="none">
+    <circle cx="360" cy="330" r="7"/><path d="M360 323v-55h180"/>
+    <circle cx="785" cy="520" r="7"/><path d="M792 520h150v70"/>
+  </g>
+  <text x="548" y="262" fill="#8fb4ff" font-family="'Courier New', monospace" font-size="18">GANTRY BEAM</text>
+  <text x="950" y="584" fill="#8fb4ff" font-family="'Courier New', monospace" font-size="18">PLASMA TORCH</text>
+
+  <rect x="80" y="876" width="560" height="48" fill="#081120" stroke="#e5484d" stroke-opacity="0.7"/>
+  <text x="104" y="908" fill="#ff8a8d" font-family="'Courier New', monospace" font-size="20" letter-spacing="1">PLACEHOLDER COVER — REPLACE WITH YOUR PROJECT PHOTO</text>
+  <text x="1520" y="908" text-anchor="end" fill="#6d89b5" font-family="'Courier New', monospace" font-size="18" letter-spacing="3">LIVENS ENGINEER / MACHINE CONCEPT</text>
+</svg>
